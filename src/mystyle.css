@@ -1,0 +1,15 @@
+body{
+    background-color: #122125;
+    color: white;
+    padding: 40px;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+div {
+    background-color: rgb(220, 215, 250);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(red, green, blue, alpha);
+
+}
